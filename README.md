@@ -8,7 +8,9 @@ Learning projects where I apply the concepts from the DeepLearning.AI Machine Le
 - **superamento-esame-regressione-logistica.ipynb** — Predicts whether a student passes an exam from study hours with logistic regression (scikit-learn), including prediction probabilities.
 - **discesa-gradiente-da-zero.ipynb** — Implements the cost function and gradient descent from scratch on the house-price data, finding the same line as scikit-learn.
 - **sigmoide-da-zero.ipynb** — Implements the sigmoid function, the logistic cost function and gradient descent from scratch on the exam data, finding the decision boundary.
-- **feature-scaling-da-zero.ipynb** — Shows why feature scaling matters: gradient descent struggles without it and converges with hand-written z-score normalization, compared with scikit-learn's StandardScaler.
+- **feature-scaling** — Shows why feature scaling matters: gradient descent struggles without it and converges with hand-written z-score normalization, compared with scikit-learn's StandardScaler.
+**polynomial-regression.ipynb** — Shows why a straight line fails when prices grow as a curve: adding the x² feature lets gradient descent fit a parabola with near-zero cost, compared with scikit-learn's PolynomialFeatures.
+**regressione-piu-caratteristiche.ipynb** — Predicts house price from surface, rooms and age: surface alone leaves a cost around 22, all three features with hand-written z-score scaling bring it to near zero, compared with scikit-learn.
 
 ## Tools
 
