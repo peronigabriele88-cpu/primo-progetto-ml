@@ -12,6 +12,6 @@ Learning projects where I apply the concepts from the DeepLearning.AI Machine Le
 - **polynomial-regression.ipynb** — Shows why a straight line fails when prices grow as a curve: adding the x² feature lets gradient descent fit a parabola with near-zero cost, compared with scikit-learn's PolynomialFeatures.
 - **regressione-piu-caratteristiche.ipynb** — Predicts house price from surface, rooms and age: surface alone leaves a cost around 22, all three features with hand-written z-score scaling bring it to near zero, compared with scikit-learn.
 - **regolarizzazione.ipynb** — Regularization from scratch: regularized cost and gradient functions for linear and logistic regression written with explicit loops, verified against the lab examples, then gradient descent training showing how lambda shrinks the weights.
+- - **reti-neurali-da-zero** — Neurons and layers in TensorFlow (DeepLearning.AI Course 2, Lab 1): a linear neuron as linear regression and a sigmoid neuron as logistic regression, weights set by hand and compared against the formulas.
 ## Tools
-- **reti-neurali-da-zero** — Neurons and layers in TensorFlow (DeepLearning.AI Course 2, Lab 1): a linear neuron as linear regression and a sigmoid neuron as logistic regression, weights set by hand and compared against the formulas.
 Python, NumPy, Matplotlib, scikit-learn, Google Colab.
