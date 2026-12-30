@@ -12,7 +12,7 @@ Learning projects where I apply the concepts from the DeepLearning.AI Machine Le
 - **polynomial_regression.ipynb** — Shows why a straight line fails when prices grow as a curve: adding the x² feature lets gradient descent fit a parabola with near-zero cost, compared with scikit-learn's PolynomialFeatures.
 - **regressione_piu_caratteristiche.ipynb** — Predicts house price from surface, rooms and age: surface alone leaves a cost around 22, all three features with hand-written z-score scaling bring it to near zero, compared with scikit-learn.
 - **regolarizzazione.ipynb** — Regularization from scratch: regularized cost and gradient functions for linear and logistic regression written with explicit loops, verified against the lab examples, then gradient descent training showing how lambda shrinks the weights.
-- **reti_neurali.ipynb** — Neurons and layers in TensorFlow (DeepLearning.AI Course 2, Lab 1): a linear neuron as linear regression and a sigmoid neuron as logistic regression, weights set by hand and compared against the formulas.
-- **coffee_roasting_tensorflow.ipynb** — Coffee roasting neural network in TensorFlow (DeepLearning.AI Course 2, Lab 2): a hidden layer of 3 sigmoid neurons and a sigmoid output learn the good-roast region from 200 examples, reaching 100% training accuracy, with a plot of the learned decision region.
+- **reti_neurali.ipynb** — Neurons and layers in TensorFlow: a linear neuron as linear regression and a sigmoid neuron as logistic regression, weights set by hand and compared against the formulas.
+- **coffee_roasting_tensorflow.ipynb** — Coffee roasting neural network in TensorFlow: a hidden layer of 3 sigmoid neurons and a sigmoid output learn the good-roast region from 200 examples, reaching 100% training accuracy, with a plot of the learned decision region.
 ## Tools
 Python, NumPy, Matplotlib, scikit-learn, TensorFlow, Google Colab.
